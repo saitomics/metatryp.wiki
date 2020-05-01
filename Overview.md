@@ -3,10 +3,10 @@ The METATRYP tools are intended to help researchers answer questions about prote
 
 Some specific questions that these tools help provide answers for include:
 
-Is tryptic peptide XXX found in Proteome A and Proteome B?
-How many tryptic peptides do Proteome A and Proteome B have in common?
-Are tryptic peptides XXX and YYY both found in Proteome A?
-How many tryptic peptides are there in Proteome A that differ from peptide XXX by n positions?
+* Is tryptic peptide XXX found in Proteome A and Proteome B?
+* How many tryptic peptides do Proteome A and Proteome B have in common?
+* Are tryptic peptides XXX and YYY both found in Proteome A?
+* How many tryptic peptides are there in Proteome A that differ from peptide XXX by n positions?
 
 Please note that this is not designed as a high-performance/high-volume solution; Instead it is intended to function as a quick-and-easy testing bed for doing computational analyses of proteomics data.
 
