@@ -6,8 +6,7 @@ The METATRYP software consists of:
 2): python libraries, for processing, ingesting, and analyzing data. 
 3): command-line scripts, to act as interfaces to the python libraries and the database.
 
-* Overview
-* Installation Instructions
+* Overview[Overview](https://github.com/saitomics/metatryp/wiki/Overview)Installation Instructions
 * Quick Usage Guide
     * Initialize the Database
         * Use example database
