@@ -5,13 +5,9 @@
     * [Run tests](https://github.com/saitomics/metatryp/wiki/Installation-Instructions#3-run-tests)
     * [Initialize database](https://github.com/saitomics/metatryp/wiki/Installation-Instructions#4-initialize-the-sqlite-database-follow-a-or-b)
 * [Quick Usage Guide](https://github.com/saitomics/metatryp/wiki/Quick-Usage-Guide)
-    * Initialize the Database
-        * Use example database
-        * Initialize a new database
-    * Digest and Ingest new taxa
-    * Generate peptide redundancy tables
-    * Query sequences for matches in taxa
-    * Clear data for a given set of taxa
+    * [Digest and ingest new taxa](https://github.com/saitomics/metatryp/wiki/Quick-Usage-Guide#1-digest-and-ingest-data)
+    * [Generate peptide redundancy tables](https://github.com/saitomics/metatryp/wiki/Quick-Usage-Guide#2-generate-redundancy-tables)
+    * [Remove taxa from database](https://github.com/saitomics/metatryp/wiki/Quick-Usage-Guide#3-remove-taxa-from-the-database)
 * [Database Schema](https://github.com/saitomics/metatryp/wiki/Database-Schema)
 * [Directly query database via SQL](https://github.com/saitomics/metatryp/wiki/SQL-Query-Examples)
 * [Tutorial](https://github.com/saitomics/metatryp/wiki/Tutorial)
