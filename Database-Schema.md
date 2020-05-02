@@ -9,7 +9,7 @@ This section describes the redundancy database tables and their relationships
 The goals of the schema are:
 - to make analysis fast
 - to make queries simple
-- to provide flexibility to answer wide range of questions
+- to provide flexibility to answer a wide range of questions
 
 ### Tables
 
