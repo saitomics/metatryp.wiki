@@ -7,11 +7,11 @@ bin/digest_and_ingest.sh file1.fasta file2.fasta ...
 This script reads the FASTA files, and runs digestions on their sequences. You should see a fair amount of output as these files are processed.
 
 ### 2: Generate redundancy tables
-1.: See available taxon ids by querying DB: e.g. 
+1. See available taxon ids by querying DB: e.g. 
 ````
 bin/list_taxon_ids.sh
 ````
-2.: Generate redundancy tables for groups of taxons e.g.
+2. Generate redundancy tables for groups of taxons e.g.
 ````
 bin/generate_redundancy_tables.sh --taxon-ids syn8102 syn7502 syn7503 --output-dir exampleRedundancyTables
 ````
@@ -22,7 +22,7 @@ Note that you can also specify a file that contains a list of taxon IDs, e.g
 bin/generate_redundancy_tables.sh --taxon-id-file taxon_id_list.txt --output-dir exampleRedundancyTables
 ````
 
-3.: View resulting files in exampleRedundancyTables
+3. View resulting files in exampleRedundancyTables
         * redundancy.db.sqlite is generated with the redundancy information
         * counts.csv contains counts of redundant peptides
         * percents.csv contains the values in counts.csv, divided by the number of unique peptides in the *union* of digestions of a taxa pair.
