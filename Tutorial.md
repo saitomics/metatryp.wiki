@@ -36,8 +36,8 @@ This file should be one taxon name per line in a text file.
 ```
 ./bin/query_by_sequence.sh --sequence VAAEAVLSMTK
 ```
-Can also use "fuzzy searching" to allow for amino acid mismatches. Use flag `--max-distance 2`. Note: fuzzy searching can be quite slow.
- **Output:**
+Can also use "fuzzy searching" to allow for amino acid mismatches. Use flag `--max-distance 2`. Note: fuzzy searching can be quite slow.  
+**Output:**
 ```
 query,taxon,lev_distance,match
 VAAEAVLSMTK,Prochlorococcus_marinus_MIT9312,0,VAAEAVLSMTK
