@@ -11,15 +11,15 @@ The goals of the schema are:
 - to make queries simple
 - to provide flexibility to answer a wide range of questions
 
-### Tables
+## Tables
 
-#### taxon
+### taxon
 description: taxon proteome record
 
 columns:
 - id
 
-#### protein
+### protein
 description: canonical protein records
 
 columns:
@@ -27,7 +27,7 @@ columns:
 - sequence (notated as amino acid residues)
 - mass
 
-#### taxon_protein
+### taxon_protein
 description: records if taxon proteome X contains protein Y
 
 columns:
@@ -37,7 +37,7 @@ columns:
 - metadata (metadata associated with the occurence of the protein, 
             e.g. FASTA headers or NIH IDs)
 
-#### peptide
+### peptide
 description: canonical peptide records
 
 columns:
@@ -45,7 +45,7 @@ columns:
 - sequence (in amino acid residues)
 - mass
 
-#### protease
+### protease
 description: protease records
 
 columns: 
@@ -53,7 +53,7 @@ columns:
 - cleavage_rule (rule for how this protease cleaves an amino acid sequence.
   Normally this is a regular expression)
 
-#### digest
+### digest
 description: digest records
 columns:
 - id
@@ -62,7 +62,7 @@ columns:
 - min_acids (ignore any peptides with < this many acids)
 - max_acids (ignore any peptides with > this many acids)
 
-#### taxon_digest
+### taxon_digest
 description: records whether taxon proteome X has been digested with digest Y
 
 columns:
@@ -70,7 +70,7 @@ columns:
 - taxon_id (foreign key to taxon.id)
 - digest_id (foreign key to digest.id)
 
-#### protein_digest
+### protein_digest
 description: records whether protein X has been digested with digest Y
 
 columns:
@@ -78,7 +78,7 @@ columns:
 - protein_id (foreign key to protein.id)
 - digest_id (foreign key to digest.id)
 
-#### protein_digest_peptide
+### protein_digest_peptide
 description: records if petide X is a product of protein_digest Y
 
 columns:
@@ -87,7 +87,7 @@ columns:
 - protein_digest_id (foreign key to protein_digest.id) 
 - count (# of times peptide X appeared in protein_digest Y)
 
-#### protein_digest_peptide
+### protein_digest_peptide
 description: records if petide X is a product of taxon_digest Y
 
 columns:
