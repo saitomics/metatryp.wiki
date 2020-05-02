@@ -22,7 +22,8 @@ Alteromonas_macleodii_MIT1002
 ```
 
 ### 2. Generate a redundancy table for two taxa:
-```./bin/generate_redundancy_tables.sh --taxon-ids Alteromonas_macleodii_D7 Alteromonas_macleodii_DE --output-dir example2taxaRedundancy
+```
+./bin/generate_redundancy_tables.sh --taxon-ids Alteromonas_macleodii_D7 Alteromonas_macleodii_DE --output-dir example2taxaRedundancy
 ```
 
 ### 3. Generate a redundancy table for taxa using a file of taxa ids:
