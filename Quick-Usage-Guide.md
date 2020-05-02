@@ -26,3 +26,9 @@ bin/generate_redundancy_tables.sh --taxon-id-file taxon_id_list.txt --output-dir
     * redundancy.db.sqlite is generated with the redundancy information
     * counts.csv contains counts of redundant peptides
     * percents.csv contains the values in counts.csv, divided by the number of unique peptides in the *union* of digestions of a taxa pair.
+
+### 3: Remove Taxa from the Database
+If you wish to **delete** data for a given set of taxa in the database, run a command like this:
+````
+bin/clear_taxon_data.sh --taxon-ids taxa_name
+````
