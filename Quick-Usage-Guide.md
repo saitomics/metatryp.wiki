@@ -25,3 +25,9 @@ bin/generate_redundancy_tables.sh --taxon-id-file taxon_id_list.txt --output-dir
 3.: View resulting files in exampleRedundancyTables
     - counts.csv contains counts of redundant peptides
     - percents.csv contains the values in counts.csv, divided by the number of unique peptides in the *union* of digestions of a taxa pair.
+
+4.: Query the redundancy table via SQL
+````
+sqlite3 redundancy.db.sqlite "SELECT taxon.id FROM taxon"
+````
+
