@@ -9,7 +9,7 @@ These instructions assume that you are running within a Unix operating system.
     * Activate the environment: `conda activate metatryp1`
 * B: Create an environment with virtualenv
     * Will need python 2.7 and pip
-    * Install virtualenv: [http://www.virtualenv.org/en/latest/virtualenv.html#installation](http://www.virtualenv.org/en/latest/virtualenv.html#installation)
+    * Install virtualenv: [https://virtualenv.pypa.io/en/latest/installation.html](https://virtualenv.pypa.io/en/latest/installation.html)
     * Create a virtualenv: Navigate into the unzipped directory you created above `metatryp-master` (. It should contain this README.md file. Then run this command: virtualenv py2.7. This will create a new python virtual environment directory named 'py2.7'.
     * Install dependencies via pip: Still in the same directory, run this command: bin/install_requirements.sh. This will install other python libraries that are necessary for these tools to work. (currently, just the SqlAlchemy library).
     * (optional). Install the sqlite3 command-line client: If you wish run your own SQL queries on the protein db, it is recommended that you install the sqlite3 client. This should be possible through your system's package manager. E.g. on Ubuntu, the command to do this would look like sudo apt-get install sqlite3.
