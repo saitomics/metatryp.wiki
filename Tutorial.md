@@ -33,10 +33,17 @@ Alteromonas_macleodii_MIT1002
 This file should be one taxon name per line in a text file.
 
 ### 4. Query taxon sequences for the presence of a peptide:
+
+#### A. Basic Query:
+This will search for the presence of a peptide in the database using an exact string match of the peptide. (Fast search speed.)
 ```
 ./bin/query_by_sequence.sh --sequence VAAEAVLSMTK
 ```
-Can also use "fuzzy searching" to allow for amino acid mismatches. Use flag `--max-distance 2`. Note: fuzzy searching can be quite slow.
+#### B. "Fuzzy" Query:
+Can also use "fuzzy searching" to allow for amino acid mismatches. Use flag `--max-distance` to adjust the number of substitution sites. Note: fuzzy searching can be quite slow. Based upon a Levenshtein distance calculation of substitutions, not biological amino acid substitution models. Use `--sequence` to search on a single peptide sequence of `--sequence-file` to search multiple peptides at once (file should contain one peptide sequence per line.)
+```
+./bin/query_by_sequence_distance.sh --sequence VAAEAVLSMTK --max-distance 2
+```
 
 ### 5. Make a clean database:
 The METATRYP software searches the database named `proteomics.db.sqlite`. To start with a clean database, either move the tutorial database file `proteomics.db.sqlite` to another location, rename it, or delete it. Then initialize a new sqlite database by following step [4.A.](https://github.com/saitomics/metatryp/wiki/Installation-Instructions#4-initialize-the-sqlite-database-follow-a-or-b) in the installation instructions. 
